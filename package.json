@@ -4,12 +4,13 @@
   "description": "devcamper backend api",
   "main": "server.js",
   "scripts": {
-    "start": "NODE_ENV=production node server",
-    "dev": "nodemon server"
+    "start": "node init && NODE_ENV=production node server",
+    "dev": "node init && nodemon server"
   },
   "author": "Nshuti Jabes",
   "license": "MIT",
   "dependencies": {
+    "color": "^4.2.0",
     "dotenv": "^12.0.3",
     "express": "^4.17.2",
     "helmet": "^5.0.1",
